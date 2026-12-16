@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [
-    { name = "Utkarsh Bansal", email = "utkarsh08bansal@gmail.com" }
+    { name = "Saksham Agarwal", email = "sakshamagarwal824@gmail.com" }
 ]
 classifiers = [
     "Development Status :: 4 - Beta",
@@ -49,9 +49,9 @@ perf = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/Utk-858/Context-aware-cache"
-Repository = "https://github.com/Utk-858/Context-aware-cache"
-Bug-Tracker = "https://github.com/Utk-858/Context-aware-cache/issues"
+Homepage = "https://github.com/Saksham-A-garwal/RagCache"
+Repository = "https://github.com/Saksham-A-garwal/RagCache"
+Bug-Tracker = "https://github.com/Saksham-A-garwal/RagCache/issues"
 
 [tool.hatch.build.targets.wheel]
 packages = ["rag_cache"]
