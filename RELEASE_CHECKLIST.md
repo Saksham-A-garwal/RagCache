@@ -1,6 +1,6 @@
 # RAGCache Release & Versioning Guide
 
-This document describes the semantic versioning strategy, installation patterns, and the step-by-step checklist to prepare and publish the `rag-cachex` package on PyPI.
+This document describes the semantic versioning strategy, installation patterns, and the step-by-step checklist to prepare and publish the `contextual-rag-cache` package on PyPI.
 
 ---
 
@@ -29,25 +29,25 @@ Once published, users can install RAGCache under various configurations dependin
 ### Core Installation (Minimal Dependencies)
 Installs only core schemas (`pydantic`), the Redis integration (`redis`), and Prometheus telemetry (`prometheus-client`). Fits production pipelines using a remote Redis server and custom/external vector stores or remote embeddings (e.g., OpenAI).
 ```bash
-pip install rag-cachex
+pip install contextual-rag-cache
 ```
 
 ### Installation with Local FAISS Support
 Installs core dependencies plus `faiss-cpu` and `numpy` to support local high-performance vector operations.
 ```bash
-pip install "rag-cachex[faiss]"
+pip install "contextual-rag-cache[faiss]"
 ```
 
 ### Installation with Offline Embeddings Support
 Installs core dependencies plus `sentence-transformers` to run offline local embeddings natively on the host machine.
 ```bash
-pip install "rag-cachex[embeddings]"
+pip install "contextual-rag-cache[embeddings]"
 ```
 
 ### Complete Installation (All Backends)
 Installs all of the above optional backends.
 ```bash
-pip install "rag-cachex[all]"
+pip install "contextual-rag-cache[all]"
 ```
 
 ### Editable Development Installation
@@ -107,7 +107,7 @@ Follow these steps for every release. Do **NOT** publish directly without going 
    ```bash
    python3 -m venv test_env
    source test_env/bin/activate
-   pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple/ rag-cachex[all]
+   pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple/ contextual-rag-cache[all]
    ```
 3. [ ] Verify imports and basic quickstart works inside `test_env`:
    ```bash
@@ -121,7 +121,7 @@ Follow these steps for every release. Do **NOT** publish directly without going 
    ```
 2. [ ] Verify publication by installing in a new virtual environment:
    ```bash
-   pip install rag-cachex[all]
+   pip install contextual-rag-cache[all]
    ```
 
 ### Step 5: Post-Release Tagging
